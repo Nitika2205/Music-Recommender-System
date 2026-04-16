@@ -1,0 +1,5 @@
+
+step1  install all libraries
+step2  open sample.py and run it ,only needed for first time for taking your samples
+step3  then open trainer.py and run it, that train the model on your samples and create trainer.yml file, it need to run only first time 
+step4  then run  the David file ,that was the main file . 
